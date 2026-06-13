@@ -1,0 +1,14 @@
+{
+  "hero_cards": ["Ah", "Kh"],
+  "board_cards": ["Qh", "Jh", "2c"],
+  "pot": 100,
+  "to_call": 25,
+  "opponents": 1,
+  "street": "flop",
+  "position": "button",
+  "effective_stack": 500,
+  "min_raise": 75,
+  "notes": [
+    "示例：翻牌圈有坚果同花听牌和顺子听牌。"
+  ]
+}
